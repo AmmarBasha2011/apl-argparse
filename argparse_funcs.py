@@ -192,7 +192,7 @@ ARGPARSE_HELP = [
 ]
 
 IMPORT_NAME = "argparse"
-IMPORT_CHECK = "argparse\."
+IMPORT_CHECK = r"argparse\."
 IMPORT_STATEMENT = "import argparse"
 
 # معاملات عربية للحجج (تُترجم قبل علامة =)
