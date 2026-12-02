@@ -125,6 +125,8 @@ ARGPARSE_FUNCS = {
     # المخرجات
     "Namespace": "argparse.Namespace",
     "FILE": "argparse.FileType",
+    "أنشئ_محلل": "argparse.ArgumentParser",
+    "محلل": "argparse.ArgumentParser",
 }
 
 # Standalone helpers: take the parser as the first argument
@@ -171,8 +173,7 @@ ARGPARSE_HELP = [
     "خزن_ثابت(قيمة)         - خزن ثابت",
     "خزن_صحيح()             - خزن True",
     "خزن_خطأ()             - خزن False",
-    "أضف(قيمة)              - إضافة لقائمة",
-    "عد()                    - عدد المرات",
+
     "مساعدة_وسائط()                - عرض المساعدة",
     "إصدار_وسائط(نص)              - عرض الإصدار",
     "# === التحليل ===",
