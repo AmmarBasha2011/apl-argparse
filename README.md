@@ -120,6 +120,8 @@
 | `خيارات_وسائط` | `choices` | ثابت |
 | `nargs` | `nargs` | ثابت |
 | `metavar` | `metavar` | ثابت |
+| `أنشئ_محلل` | `argparse.ArgumentParser` | دالة |
+| `محلل` | `argparse.ArgumentParser` | دالة |
 
 ## الملفات
 
