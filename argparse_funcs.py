@@ -48,8 +48,6 @@ ARGPARSE_FUNCS = {
     "الإجراء": "action",
     "ثابت": "const",
     "خيارات_وسائط": "choices",
-    " nargs": "nargs",
-    " metavar": "metavar",
     
     # الإجراءات
     "خزن": "store",
